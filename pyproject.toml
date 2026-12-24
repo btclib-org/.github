@@ -58,7 +58,7 @@ test = [
     # with, at the version the link hooks install:
     # tests/check_link_destinations_test.py keeps the hooks' pin and
     # uv.lock's equal to this one
-    "markdown-it-py==4.3.0",
+    "markdown-it-py==4.4.0",
     "pytest",
     # section 7's default, taken rather than declined: tests/README.md
     # says what the shuffle guards in this suite and what argued against
